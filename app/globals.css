@@ -1,9 +1,16 @@
 @import "tailwindcss";
 
+
 :root {
-  --background: #ffffff;
+  --color-primary: #5BC17F;
+  --color-safaricom: #049C21;
+  --color-airtel: #F2000A;
+  --color-telkom: #0088E5;
+   --background: #ffffff;
   --foreground: #171717;
 }
+
+
 
 @theme inline {
   --color-background: var(--background);
